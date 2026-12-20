@@ -4,7 +4,7 @@ window.SIYARAM = {
     "sanghlekha": {
       "launch": "https://script.google.com/macros/s/AKfycbxzH_mTnSwpwFSl5kUQCGjXWuXUBHS8w3WTmBQ4Ey3QGOEpm9DyGQKWNN-AMlR2U8C9/exec?org=DEMOWA",
       "manual": "manuals/sanghlekha.pdf",
-      "version": "Draft general guide"
+      "version": "General user guide"
     },
     "vatasvattha": {
       "launch": "",
