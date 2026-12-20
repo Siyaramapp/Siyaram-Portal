@@ -6,3 +6,5 @@ Maintenance: review policies periodically and update their revision dates. Verif
 Architecture diagram: replace assets/licensing-architecture.png to update the image without changing HTML. The diagram represents the target shared architecture, not verified live deployment.
 
 Portal logo: replace assets/logo.webp with your new WebP image using the same filename. All page headers use this shared image.
+
+Demo requests: each application page has a local form that opens Gmail compose or the default email application. The visitor must send the message. The recipient is supportEmail in site-config.js. No backend, database or portal authentication is used. Each application manages its own 14-day demo validity. Launch links open in a new tab; unset launch URLs remain hidden.
