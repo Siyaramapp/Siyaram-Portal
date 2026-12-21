@@ -12,7 +12,7 @@ window.SIYARAM = {
       "version": "Based on v0.4.7 requirements"
     },
     "parivaiklekha": {
-      "launch": "",
+      "launch": "https://script.google.com/macros/s/AKfycbxWSueXea5LEe_l3A5gRE0sUmhgOph7EHZ5hgXqZVWSIqngYzvoMH6_H7MCOlAJzP0/exec?org=DEMOPL",
       "manual": "manuals/parivaiklekha.pdf",
       "version": "December 2026 test candidate"
     }
